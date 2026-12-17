@@ -48,8 +48,9 @@ export default function BookingView() {
   return (
     <div className="bk">
       <header className="bk-top">
-        <Link to="/" className="bk-logo script">yoyo</Link>
+        <Link to="/" className="bk-back">← Site</Link>
         <span className="display bk-title">Programarea ta</span>
+        <Link to="/" className="bk-logo script" aria-label="Acasă">yoyo</Link>
       </header>
       <main className="bk-main">
         {v === undefined && <p className="muted">Se încarcă…</p>}

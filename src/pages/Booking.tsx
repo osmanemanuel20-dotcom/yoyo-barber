@@ -178,7 +178,18 @@ export default function Booking() {
       {/* 1. serviciu */}
       <section className="bk-block">
         <h2 className="bk-h">1. Ce faci?</h2>
-        {site.services.length === 0 && <p className="muted">{site.ready ? 'Încă nu sunt servicii adăugate.' : 'Se încarcă…'}</p>}
+        {site.services.length === 0 && (
+          site.ready ? (
+            <div className="bk-empty">
+              <p>Programările online pornesc în curând.</p>
+              <p className="muted">Până atunci, scrie-i lui {s?.display_name ?? 'Yoyo'} pe Instagram.</p>
+              {s?.instagram && (
+                <a className="btn-neon" href={`https://instagram.com/${s.instagram}`} target="_blank" rel="noreferrer">Instagram</a>
+              )}
+              <Link to="/" className="btn-ghost">Înapoi pe site</Link>
+            </div>
+          ) : <p className="muted">Se încarcă…</p>
+        )}
         <div className="choices">
           {site.services.map((sv) => (
             <button
@@ -299,8 +310,9 @@ function Shell({ children }: { children: React.ReactNode }) {
   return (
     <div className="bk">
       <header className="bk-top">
-        <Link to="/" className="bk-logo script" aria-label="Înapoi pe site">yoyo</Link>
+        <Link to="/" className="bk-back" aria-label="Înapoi pe site">← Înapoi</Link>
         <span className="display bk-title">Programare</span>
+        <Link to="/" className="bk-logo script" aria-label="Acasă">yoyo</Link>
       </header>
       <main className="bk-main">{children}</main>
     </div>

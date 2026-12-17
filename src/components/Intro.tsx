@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
 import './intro.css';
 
 const SEEN_KEY = 'yoyo_intro_seen';
@@ -86,9 +85,9 @@ export default function Intro({ onDone, onPan }: { onDone: () => void; onPan?: (
       <div className="intro__ui">
         <button className="btn-ghost" onClick={finish}>Sari peste</button>
       </div>
-      <Link to="/programare" className="btn-neon intro__book" onClick={markSeen}>
-        Programează-te
-      </Link>
+      <button className="btn-neon intro__book" onClick={start}>
+        Intră
+      </button>
     </div>
   );
 }

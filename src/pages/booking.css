@@ -16,7 +16,9 @@
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
-.bk-logo { font-size: 38px; line-height: 1; text-decoration: none; color: #fff4fb; text-shadow: 0 0 12px var(--pink); }
+.bk-back { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); text-decoration: none; font-weight: 700; font-size: 14px; }
+.bk-back:hover { border-color: var(--pink); }
+.bk-logo { margin-left: auto; font-size: 38px; line-height: 1; text-decoration: none; color: #fff4fb; text-shadow: 0 0 12px var(--pink); }
 .bk-title { font-size: 22px; letter-spacing: .04em; }
 .bk-main { width: min(640px, 100% - 32px); margin: 0 auto; padding: 20px 0 80px; }
 
@@ -113,3 +115,7 @@
 .manage-link { word-break: break-all; color: var(--pink); font-size: 14px; }
 .done__actions { display: grid; gap: 10px; justify-items: center; }
 .done p { margin: 0; }
+
+.bk-empty { display: grid; gap: 12px; justify-items: center; text-align: center; padding: 30px 0; }
+.bk-empty p { margin: 0; font-size: 18px; }
+.bk-empty .muted { font-size: 15px; }
